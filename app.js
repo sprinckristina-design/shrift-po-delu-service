@@ -1,3 +1,4 @@
+// Interactive font pairing, guided selection, live previews, and carousel behavior.
 import {pairs,rankPairs,fontUrl} from './data.js';
 
 const $ = selector => document.querySelector(selector);

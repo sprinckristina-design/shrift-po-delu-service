@@ -1,3 +1,4 @@
+/* Shared design tokens, responsive layout, and reduced-motion-aware transitions. */
 :root{--ink:#0b1923;--white:#f2f6f8;--ice:#bdd8e9;--blue:#244fda;--muted:#415c6b;--line:#c6d6df;--sans:'Manrope',sans-serif;--serif:'Playfair Display',Georgia,serif;--gutter:64px;--section:80px;--ease:cubic-bezier(.22,1,.36,1)}
 
 *{box-sizing:border-box}

@@ -1,3 +1,4 @@
+// Consent and campaign tracking are handled separately from the interactive font tools.
 // Optional campaign attribution. Do not initialize the tag without opt-in.
 const counter = 113734448;
 const key = 'shrift-analytics-choice-v1';
